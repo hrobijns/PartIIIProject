@@ -1,0 +1,1759 @@
+Taken data from 175 galaxies, making one DataFrame with 3391 rows.
+Fitting galaxies:   0%|          | 0/175 [00:00<?, ?it/s]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [40.04312685 51.11132171 48.75808706 37.6939023  32.63336878 48.76377795]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [53.77300082 67.20182113 62.63199128 47.71627975 49.07292783 80.92000885]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [53.77300082 67.20182113 62.63199128 47.71627975 49.07292783 80.92000885]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [53.77300082 67.20182113 62.63199128 47.71627975 49.07292783 80.92000885]
+Fitting galaxies:   1%|          | 1/175 [00:13<39:51, 13.75s/it]Fitting galaxies:   2%|▏         | 4/175 [00:26<17:09,  6.02s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [41.00344806 78.41404789 80.32763646 52.91683743 40.52464189 69.92714158]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 59.72906819 125.77626407 125.52285144  71.64187838  57.37147897
+ 100.74252754]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 59.72906819 125.77626407 125.52285144  71.64187838  57.37147897
+ 100.74252754]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 59.72906819 125.77626407 125.52285144  71.64187838  57.37147897
+ 100.74252754]
+Fitting galaxies:   3%|▎         | 5/175 [00:39<22:34,  7.97s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.64157741 23.69114962 20.3540215  18.65008127 21.29035834 21.50271069]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.64157741 23.69114962 20.3540215  18.65008127 21.29035834 21.50271069]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.64157741 23.69114962 20.3540215  18.65008127 21.29035834 21.50271069]
+Fitting galaxies:   3%|▎         | 6/175 [00:47<22:21,  7.94s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [24.36420871 31.0853197  29.42909846 30.67387409 35.56941254 27.096077  ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [24.36420871 31.0853197  29.42909846 30.67387409 35.56941254 27.096077  ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [24.36420871 31.0853197  29.42909846 30.67387409 35.56941254 27.096077  ]
+Fitting galaxies:   4%|▍         | 7/175 [00:55<22:12,  7.93s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.01641824 18.92927338 20.61405681 19.72056281 17.61377483 19.45389087]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.01641824 18.92927338 20.61405681 19.72056281 17.61377483 19.45389087]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.01641824 18.92927338 20.61405681 19.72056281 17.61377483 19.45389087]
+Fitting galaxies:   5%|▍         | 8/175 [01:03<22:08,  7.96s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.29477536 22.92226126 21.56354235 23.19532199 24.79939921 21.15751589]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.29477536 22.92226126 21.56354235 23.19532199 24.79939921 21.15751589]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.29477536 22.92226126 21.56354235 23.19532199 24.79939921 21.15751589]
+Fitting galaxies:   5%|▌         | 9/175 [01:08<19:58,  7.22s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.64229541 30.94610359 23.85051678 24.42190041 21.86525684 22.20081879]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.64229541 30.94610359 23.85051678 24.42190041 21.86525684 22.20081879]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.64229541 30.94610359 23.85051678 24.42190041 21.86525684 22.20081879]
+Fitting galaxies:   6%|▌         | 10/175 [01:14<18:29,  6.73s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.64803064 25.52273563 20.62847157 21.87718417 20.78039028 24.46284296]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.64803064 25.52273563 20.62847157 21.87718417 20.78039028 24.46284296]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.64803064 25.52273563 20.62847157 21.87718417 20.78039028 24.46284296]
+Fitting galaxies:   6%|▋         | 11/175 [01:19<17:28,  6.39s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.3960593  31.11064748 31.48838616 24.36801445 28.74812554 31.77206882]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.3960593  31.11064748 31.48838616 24.36801445 28.74812554 31.77206882]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.3960593  31.11064748 31.48838616 24.36801445 28.74812554 31.77206882]
+Fitting galaxies:   7%|▋         | 12/175 [01:25<16:34,  6.10s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.82645975 21.11796184 24.74660405 24.14448857 17.43467373 21.21408256]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.82645975 21.11796184 24.74660405 24.14448857 17.43467373 21.21408256]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.82645975 21.11796184 24.74660405 24.14448857 17.43467373 21.21408256]
+Fitting galaxies:   7%|▋         | 13/175 [01:30<16:10,  5.99s/it]The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.50568884 21.7359687  19.42037501 17.61877328 23.03817271 23.66893914]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.50568884 21.7359687  19.42037501 17.61877328 23.03817271 23.66893914]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.50568884 21.7359687  19.42037501 17.61877328 23.03817271 23.66893914]
+Fitting galaxies:   9%|▊         | 15/175 [01:36<11:46,  4.41s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.48950483 20.58451041 19.89870128 18.47983523 20.69289504 23.46993272]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.48950483 20.58451041 19.89870128 18.47983523 20.69289504 23.46993272]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.48950483 20.58451041 19.89870128 18.47983523 20.69289504 23.46993272]
+Fitting galaxies:  10%|▉         | 17/175 [01:43<11:04,  4.20s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [48.86695171 80.4047994  81.31334206 35.32731813 40.00870587 59.58463255]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.69464305 116.10138049 123.10655102  53.56274275  57.46785387
+ 103.09813593]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.69464305 116.10138049 123.10655102  53.56274275  57.46785387
+ 103.09813593]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.69464305 116.10138049 123.10655102  53.56274275  57.46785387
+ 103.09813593]
+Fitting galaxies:  10%|█         | 18/175 [01:52<13:22,  5.11s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.84904722 19.3987538  25.26733881 16.87364031 19.09937744 24.61243981]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.84904722 19.3987538  25.26733881 16.87364031 19.09937744 24.61243981]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.84904722 19.3987538  25.26733881 16.87364031 19.09937744 24.61243981]
+Fitting galaxies:  11%|█▏        | 20/175 [01:57<10:37,  4.11s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.16889622 22.10645586 18.93974918 21.46530573 20.63529261 21.43821482]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.16889622 22.10645586 18.93974918 21.46530573 20.63529261 21.43821482]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.16889622 22.10645586 18.93974918 21.46530573 20.63529261 21.43821482]
+Fitting galaxies:  12%|█▏        | 21/175 [02:02<11:13,  4.37s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.827491   22.92901024 22.42039751 18.357448   21.03818011 27.14164804]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.827491   22.92901024 22.42039751 18.357448   21.03818011 27.14164804]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.827491   22.92901024 22.42039751 18.357448   21.03818011 27.14164804]
+Fitting galaxies:  13%|█▎        | 22/175 [02:07<11:43,  4.60s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.52051299 18.77700678 19.79086754 21.18939431 19.13174797 18.69443585]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.52051299 18.77700678 19.79086754 21.18939431 19.13174797 18.69443585]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.52051299 18.77700678 19.79086754 21.18939431 19.13174797 18.69443585]
+Fitting galaxies:  13%|█▎        | 23/175 [02:14<12:53,  5.09s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [43.38325431 67.46582618 64.92318519 39.77263844 43.90058088 52.89208607]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 62.6045415  101.03238462  99.1883307   57.01863808  61.36190046
+  84.93471541]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 62.6045415  101.03238462  99.1883307   57.01863808  61.36190046
+  84.93471541]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 62.6045415  101.03238462  99.1883307   57.01863808  61.36190046
+  84.93471541]
+Fitting galaxies:  14%|█▎        | 24/175 [02:23<15:45,  6.26s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.98271903 22.01097932 21.13569729 20.81005304 22.33404344 23.61663283]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.98271903 22.01097932 21.13569729 20.81005304 22.33404344 23.61663283]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.98271903 22.01097932 21.13569729 20.81005304 22.33404344 23.61663283]
+Fitting galaxies:  14%|█▍        | 25/175 [02:29<15:24,  6.17s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.04724592 23.2634427  30.93296251 24.17231877 25.26854706 24.58558403]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.04724592 23.2634427  30.93296251 24.17231877 25.26854706 24.58558403]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.04724592 23.2634427  30.93296251 24.17231877 25.26854706 24.58558403]
+Fitting galaxies:  15%|█▌        | 27/175 [02:35<11:22,  4.61s/it]Fitting galaxies:  16%|█▌        | 28/175 [02:41<12:05,  4.94s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [41.82325643 54.28238159 53.03985441 42.76552465 40.45727917 51.83664866]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [60.97065773 80.74878118 75.03578592 54.54652355 56.183417   70.56373022]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [60.97065773 80.74878118 75.03578592 54.54652355 56.183417   70.56373022]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [60.97065773 80.74878118 75.03578592 54.54652355 56.183417   70.56373022]
+Fitting galaxies:  17%|█▋        | 29/175 [02:49<14:27,  5.94s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [45.58463668 81.4338699  82.82548375 44.60907014 44.89804808 57.3875662 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 69.82176716 104.747347   106.11848562  64.69498743  56.04431395
+  82.78784638]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 69.82176716 104.747347   106.11848562  64.69498743  56.04431395
+  82.78784638]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 69.82176716 104.747347   106.11848562  64.69498743  56.04431395
+  82.78784638]
+Fitting galaxies:  17%|█▋        | 30/175 [03:00<17:01,  7.04s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.46301976 21.79856566 22.14756798 22.58348241 23.05890358  1.
+ 20.67185382]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.46301976 21.79856566 22.14756798 22.58348241 23.05890358  1.
+ 20.67185382]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.46301976 21.79856566 22.14756798 22.58348241 23.05890358  1.
+ 20.67185382]
+Fitting galaxies:  18%|█▊        | 31/175 [03:08<17:36,  7.33s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [52.91818195 88.98230061 95.9632995  79.69601043 49.06682011 60.30346074]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 63.06682598 116.84052854 127.36368691 113.2275442   74.81543468
+  99.7638406 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 63.06682598 116.84052854 127.36368691 113.2275442   74.81543468
+  99.7638406 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 63.06682598 116.84052854 127.36368691 113.2275442   74.81543468
+  99.7638406 ]
+Fitting galaxies:  18%|█▊        | 32/175 [03:17<18:32,  7.78s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.77509411 20.39689489 19.56201284 19.9365595  17.62306622 20.45231169]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.77509411 20.39689489 19.56201284 19.9365595  17.62306622 20.45231169]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.77509411 20.39689489 19.56201284 19.9365595  17.62306622 20.45231169]
+Fitting galaxies:  19%|█▉        | 33/175 [03:23<17:10,  7.25s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.09972496 18.64133808 19.61808692 17.56192279 19.16197234 19.50451286]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.09972496 18.64133808 19.61808692 17.56192279 19.16197234 19.50451286]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.09972496 18.64133808 19.61808692 17.56192279 19.16197234 19.50451286]
+Fitting galaxies:  19%|█▉        | 34/175 [03:30<17:30,  7.45s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.65319303 31.41866711 27.21994532 23.28840028  1.         27.25964458]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.65319303 31.41866711 27.21994532 23.28840028  1.         27.25964458]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.65319303 31.41866711 27.21994532 23.28840028  1.         27.25964458]
+Fitting galaxies:  20%|██        | 35/175 [03:36<16:16,  6.97s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.52301198 21.57060516 22.34172876 20.0509574  20.54742587 24.11802288]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.52301198 21.57060516 22.34172876 20.0509574  20.54742587 24.11802288]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.52301198 21.57060516 22.34172876 20.0509574  20.54742587 24.11802288]
+Fitting galaxies:  21%|██        | 36/175 [03:41<14:51,  6.41s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.39938378 23.58661512 31.45339076 25.33757441 22.7542458  32.10495039]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.39938378 23.58661512 31.45339076 25.33757441 22.7542458  32.10495039]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.39938378 23.58661512 31.45339076 25.33757441 22.7542458  32.10495039]
+Fitting galaxies:  21%|██        | 37/175 [03:46<13:51,  6.02s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.30989239 39.79576326 38.62346647 27.06497399 31.01085593 28.78268372]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.30989239 39.79576326 38.62346647 27.06497399 31.01085593 28.78268372]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.30989239 39.79576326 38.62346647 27.06497399 31.01085593 28.78268372]
+Fitting galaxies:  22%|██▏       | 38/175 [03:52<13:11,  5.78s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [36.87375692 74.79687534 75.98413499 34.79288208 39.9593059  48.86031315]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.18168952 107.05685991 109.92889131  52.92245312  58.10118256
+  83.19420417]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.18168952 107.05685991 109.92889131  52.92245312  58.10118256
+  83.19420417]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.18168952 107.05685991 109.92889131  52.92245312  58.10118256
+  83.19420417]
+Fitting galaxies:  22%|██▏       | 39/175 [04:00<14:57,  6.60s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [30.53158557 31.8677103  39.02855288 35.69448656 17.89027715  1.
+ 27.58395453]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [30.53158557 31.8677103  39.02855288 35.69448656 17.89027715  1.
+ 27.58395453]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [30.53158557 31.8677103  39.02855288 35.69448656 17.89027715  1.
+ 27.58395453]
+Fitting galaxies:  23%|██▎       | 40/175 [04:06<14:31,  6.45s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.94617704 30.97130289 25.9688871  22.22599027 28.33218494 25.21500309]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.94617704 30.97130289 25.9688871  22.22599027 28.33218494 25.21500309]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.94617704 30.97130289 25.9688871  22.22599027 28.33218494 25.21500309]
+Fitting galaxies:  23%|██▎       | 41/175 [04:11<13:28,  6.04s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.54402006 27.99480613 27.09675599 24.99926508 25.67841978 25.83499908]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.54402006 27.99480613 27.09675599 24.99926508 25.67841978 25.83499908]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.54402006 27.99480613 27.09675599 24.99926508 25.67841978 25.83499908]
+Fitting galaxies:  24%|██▍       | 42/175 [04:17<13:10,  5.94s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.96077933 25.34541904 23.02388663 19.97256799 25.25521357 24.56760685]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.96077933 25.34541904 23.02388663 19.97256799 25.25521357 24.56760685]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.96077933 25.34541904 23.02388663 19.97256799 25.25521357 24.56760685]
+Fitting galaxies:  25%|██▍       | 43/175 [04:22<12:30,  5.68s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.0289469  20.29192517 18.61541852 19.09855609 18.2647411  18.58128167]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.0289469  20.29192517 18.61541852 19.09855609 18.2647411  18.58128167]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.0289469  20.29192517 18.61541852 19.09855609 18.2647411  18.58128167]
+Fitting galaxies:  25%|██▌       | 44/175 [04:28<12:47,  5.86s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [47.68138062 30.90875756 49.98444993 29.03997306 26.94595082 32.14096278]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [47.68138062 30.90875756 49.98444993 29.03997306 26.94595082 32.14096278]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [47.68138062 30.90875756 49.98444993 29.03997306 26.94595082 32.14096278]
+Fitting galaxies:  26%|██▌       | 45/175 [04:34<12:21,  5.71s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.69733801 21.64591073 23.94167518 24.89129667 23.96737881 21.28716042
+ 24.04712822]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.69733801 21.64591073 23.94167518 24.89129667 23.96737881 21.28716042
+ 24.04712822]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.69733801 21.64591073 23.94167518 24.89129667 23.96737881 21.28716042
+ 24.04712822]
+Fitting galaxies:  26%|██▋       | 46/175 [04:39<12:14,  5.69s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [30.89141249 27.38450669 34.6919894  28.41940265 27.10236011 27.14113455
+ 31.56257163]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [30.89141249 27.38450669 34.6919894  28.41940265 27.10236011 27.14113455
+ 31.56257163]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [30.89141249 27.38450669 34.6919894  28.41940265 27.10236011 27.14113455
+ 31.56257163]
+Fitting galaxies:  27%|██▋       | 47/175 [04:45<11:59,  5.62s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [39.10288115 54.95741583 59.47618993 44.14450888 30.1732376  47.57259114]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [62.55411736 86.40928189 92.06002547 63.66382608 42.79852601 68.58409682]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [62.55411736 86.40928189 92.06002547 63.66382608 42.79852601 68.58409682]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [62.55411736 86.40928189 92.06002547 63.66382608 42.79852601 68.58409682]
+Fitting galaxies:  27%|██▋       | 48/175 [04:55<14:45,  6.97s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.23524384 18.886003   20.92562824 17.64934824 19.02183398 19.57313441]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.23524384 18.886003   20.92562824 17.64934824 19.02183398 19.57313441]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.23524384 18.886003   20.92562824 17.64934824 19.02183398 19.57313441]
+Fitting galaxies:  28%|██▊       | 49/175 [05:00<13:31,  6.44s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [ 67.21538938 108.49033485  45.29361992 111.49614153  58.01054487
+  84.1776127  110.97437244]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [103.77005378 216.87775275  81.89700507 216.15649886 123.07004017
+ 149.99796123 236.94205321]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [107.87236381 317.38558544  91.28742628 321.34046548 135.06846922
+ 188.14347328 353.18668813]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 80;
+tau: [113.31352593 396.28464699  89.54459022 410.90605791 137.07502633
+ 203.8702387  437.24150422]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 80;
+tau: [113.31352593 396.28464699  89.54459022 410.90605791 137.07502633
+ 203.8702387  437.24150422]
+Fitting galaxies:  29%|██▊       | 50/175 [05:18<20:48,  9.99s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [69.93622681 81.79302511 82.87715535 46.56659501 49.50237058 63.56811881]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [103.69085924 106.51907235 115.99497173  65.17198634  64.95571385
+  95.88670869]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [103.69085924 106.51907235 115.99497173  65.17198634  64.95571385
+  95.88670869]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [103.69085924 106.51907235 115.99497173  65.17198634  64.95571385
+  95.88670869]
+Fitting galaxies:  29%|██▉       | 51/175 [05:27<19:32,  9.46s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [72.41336706 72.63992997 70.45790088 56.46279398 37.89938574 70.51905816]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [241.91405688 196.25407605 249.61632856 192.0251836   56.80870939
+ 227.34054646]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [357.34032589 275.85236625 373.91131004 259.94251533  58.48487582
+ 327.85419471]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 80;
+tau: [449.89471996 334.30891207 484.01438883 302.38423234  53.11367571
+ 417.97771121]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 80;
+tau: [449.89471996 334.30891207 484.01438883 302.38423234  53.11367571
+ 417.97771121]
+Fitting galaxies:  30%|██▉       | 52/175 [05:44<23:58, 11.70s/it]Fitting galaxies:  30%|███       | 53/175 [05:49<19:54,  9.79s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.37676818 21.5994365  25.56376496 22.28575111 23.015633   18.80949809]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.37676818 21.5994365  25.56376496 22.28575111 23.015633   18.80949809]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.37676818 21.5994365  25.56376496 22.28575111 23.015633   18.80949809]
+Fitting galaxies:  31%|███       | 54/175 [05:54<17:06,  8.49s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [36.54769333 68.51548736 70.73820785 35.90153011 29.15339046 54.9694554 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.74299879 133.56891138 137.82803116  52.10537678  51.94270265
+ 114.37013886]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.74299879 133.56891138 137.82803116  52.10537678  51.94270265
+ 114.37013886]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.74299879 133.56891138 137.82803116  52.10537678  51.94270265
+ 114.37013886]
+Fitting galaxies:  31%|███▏      | 55/175 [06:03<17:15,  8.63s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [40.42326709 50.69073401 51.31064132 44.12576866 40.11330201 57.03712798]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 67.43043571 100.58841457  98.11199082  56.38594901  59.67155295
+  86.30387486]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 67.43043571 100.58841457  98.11199082  56.38594901  59.67155295
+  86.30387486]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 67.43043571 100.58841457  98.11199082  56.38594901  59.67155295
+  86.30387486]
+Fitting galaxies:  32%|███▏      | 56/175 [06:12<16:49,  8.49s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.34764869 26.26173572 25.95679422 18.96451249 20.9208442  25.57039957]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.34764869 26.26173572 25.95679422 18.96451249 20.9208442  25.57039957]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.34764869 26.26173572 25.95679422 18.96451249 20.9208442  25.57039957]
+Fitting galaxies:  33%|███▎      | 57/175 [06:17<14:46,  7.51s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.69781353 20.17817478 17.80158321 18.72405216 19.5242284  21.35948329]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.69781353 20.17817478 17.80158321 18.72405216 19.5242284  21.35948329]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.69781353 20.17817478 17.80158321 18.72405216 19.5242284  21.35948329]
+Fitting galaxies:  33%|███▎      | 58/175 [06:22<13:12,  6.78s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.58642666 39.15975393 23.99253796 31.53433771 21.53233875 37.54665592]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.58642666 39.15975393 23.99253796 31.53433771 21.53233875 37.54665592]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.58642666 39.15975393 23.99253796 31.53433771 21.53233875 37.54665592]
+Fitting galaxies:  34%|███▎      | 59/175 [06:27<12:02,  6.23s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.36815608 22.25747318 21.77290329 16.40438742 20.25955201 21.55384657]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.36815608 22.25747318 21.77290329 16.40438742 20.25955201 21.55384657]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.36815608 22.25747318 21.77290329 16.40438742 20.25955201 21.55384657]
+Fitting galaxies:  34%|███▍      | 60/175 [06:32<11:23,  5.94s/it]The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.35174789 22.32215272 20.96706577 19.94445973 18.66772634 18.39740839]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.35174789 22.32215272 20.96706577 19.94445973 18.66772634 18.39740839]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.35174789 22.32215272 20.96706577 19.94445973 18.66772634 18.39740839]
+Fitting galaxies:  35%|███▍      | 61/175 [06:37<10:49,  5.69s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [55.75872598 75.80898352 99.37454906 43.59155534 45.46535761 63.89232971]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 65.23896314 108.68248557 122.4459801   61.17749727  61.92748407
+  81.74907131]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 65.23896314 108.68248557 122.4459801   61.17749727  61.92748407
+  81.74907131]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 65.23896314 108.68248557 122.4459801   61.17749727  61.92748407
+  81.74907131]
+Fitting galaxies:  35%|███▌      | 62/175 [06:44<11:37,  6.18s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [87.13635356 78.00427239 75.13923732 69.06868051 42.49075425 74.48595845]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [195.4221371  167.613318   108.09938365 153.57431714  68.38008301
+ 176.04540875]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [262.67719621 158.3910898  103.65732447 194.99530209  93.78222488
+ 220.54717443]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [262.67719621 158.3910898  103.65732447 194.99530209  93.78222488
+ 220.54717443]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [262.67719621 158.3910898  103.65732447 194.99530209  93.78222488
+ 220.54717443]
+Fitting galaxies:  36%|███▌      | 63/175 [06:55<13:50,  7.42s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [31.53199107 60.00523117 61.37532789 30.27302214 27.04076714 37.06768798]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.17810306 118.2090277  121.96245946  42.99664345  47.24972309
+  68.95051514]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.17810306 118.2090277  121.96245946  42.99664345  47.24972309
+  68.95051514]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 52.17810306 118.2090277  121.96245946  42.99664345  47.24972309
+  68.95051514]
+Fitting galaxies:  37%|███▋      | 64/175 [07:04<14:31,  7.85s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [32.44276578 35.14848388 47.83656711 28.13255462 28.75077538 42.06292375]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [32.44276578 35.14848388 47.83656711 28.13255462 28.75077538 42.06292375]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [32.44276578 35.14848388 47.83656711 28.13255462 28.75077538 42.06292375]
+Fitting galaxies:  37%|███▋      | 65/175 [07:09<12:47,  6.98s/it]The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.06325917 21.14934381 19.9350974  19.05891528  1.         24.17499807]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.06325917 21.14934381 19.9350974  19.05891528  1.         24.17499807]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.06325917 21.14934381 19.9350974  19.05891528  1.         24.17499807]
+Fitting galaxies:  38%|███▊      | 66/175 [07:13<11:27,  6.31s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [ 64.0865922   60.06700011 110.68227589 115.73101132  59.72541347
+   1.          69.03196587]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [114.88400774  98.80756782 159.96402569 162.3244648   91.63181287
+   1.         110.30594418]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [114.88400774  98.80756782 159.96402569 162.3244648   91.63181287
+   1.         110.30594418]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [114.88400774  98.80756782 159.96402569 162.3244648   91.63181287
+   1.         110.30594418]
+Fitting galaxies:  38%|███▊      | 67/175 [07:22<12:44,  7.08s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [78.47907377 78.03987438 51.07308479 50.82905289 46.48998574 48.36596367]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [120.04722138  91.19938311  58.92460163  90.67836367  61.36790682
+  68.37174445]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [120.04722138  91.19938311  58.92460163  90.67836367  61.36790682
+  68.37174445]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [120.04722138  91.19938311  58.92460163  90.67836367  61.36790682
+  68.37174445]
+Fitting galaxies:  39%|███▉      | 68/175 [07:29<12:39,  7.10s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [59.17367055 95.38432283 99.0259242  54.28527018 42.8394195  65.52714664]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 79.9098566  130.43693468 131.08693639  76.57927069  57.06423745
+  84.13755319]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 79.9098566  130.43693468 131.08693639  76.57927069  57.06423745
+  84.13755319]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 79.9098566  130.43693468 131.08693639  76.57927069  57.06423745
+  84.13755319]
+Fitting galaxies:  40%|████      | 70/175 [07:37<09:55,  5.67s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [ 46.92554474  92.02371606 111.47752313  49.14106819  39.9303975
+  58.39911941]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 66.77101025 128.7241639  162.20823446  72.55219498  63.55096931
+ 129.49713023]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 66.77101025 128.7241639  162.20823446  72.55219498  63.55096931
+ 129.49713023]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 66.77101025 128.7241639  162.20823446  72.55219498  63.55096931
+ 129.49713023]
+Fitting galaxies:  41%|████      | 71/175 [07:45<10:37,  6.13s/it]The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.88608536 19.52175821 21.90703158 21.08147122 18.72651789 19.78998736]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.88608536 19.52175821 21.90703158 21.08147122 18.72651789 19.78998736]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.88608536 19.52175821 21.90703158 21.08147122 18.72651789 19.78998736]
+Fitting galaxies:  41%|████      | 72/175 [07:50<10:11,  5.93s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [48.28108105 42.58169353 82.53123085 80.30899988 39.96820479 40.84352043
+ 53.34648406]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 60.68315157  58.94625097 133.01263377 133.94876716  53.37047948
+  61.65989943 107.64198206]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 60.68315157  58.94625097 133.01263377 133.94876716  53.37047948
+  61.65989943 107.64198206]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 60.68315157  58.94625097 133.01263377 133.94876716  53.37047948
+  61.65989943 107.64198206]
+Fitting galaxies:  42%|████▏     | 74/175 [07:59<08:51,  5.26s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.24339055 21.39833304 20.17850185 20.37606978 18.90566952 15.64975912]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.24339055 21.39833304 20.17850185 20.37606978 18.90566952 15.64975912]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.24339055 21.39833304 20.17850185 20.37606978 18.90566952 15.64975912]
+Fitting galaxies:  43%|████▎     | 75/175 [08:04<08:37,  5.18s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.2142293  53.33730934 58.34297989 27.8672985  25.8147026  44.73228046]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.2142293  53.33730934 58.34297989 27.8672985  25.8147026  44.73228046]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.2142293  53.33730934 58.34297989 27.8672985  25.8147026  44.73228046]
+Fitting galaxies:  43%|████▎     | 76/175 [08:09<08:22,  5.08s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.19038499 23.51844954 23.8471055  22.51347447 24.37278638 20.32943993
+ 19.1516269 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.19038499 23.51844954 23.8471055  22.51347447 24.37278638 20.32943993
+ 19.1516269 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.19038499 23.51844954 23.8471055  22.51347447 24.37278638 20.32943993
+ 19.1516269 ]
+Fitting galaxies:  44%|████▍     | 77/175 [08:14<08:34,  5.25s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.12264681 27.31992989 23.87244495 22.88685461 22.55222143 25.21967414]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.12264681 27.31992989 23.87244495 22.88685461 22.55222143 25.21967414]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.12264681 27.31992989 23.87244495 22.88685461 22.55222143 25.21967414]
+Fitting galaxies:  45%|████▌     | 79/175 [08:20<06:39,  4.16s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [56.92873409 46.83519884 83.65408696 77.91132219 41.67829927 47.94717568
+ 59.75281743]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 83.78463716  58.91566673 110.39217804 108.95977706  56.14832213
+  56.26151236  94.5448526 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 83.78463716  58.91566673 110.39217804 108.95977706  56.14832213
+  56.26151236  94.5448526 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 83.78463716  58.91566673 110.39217804 108.95977706  56.14832213
+  56.26151236  94.5448526 ]
+Fitting galaxies:  46%|████▌     | 80/175 [08:28<08:10,  5.16s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.62540528 16.656422   18.64185592 18.67601684 17.38280599 20.03492453
+ 20.43416041]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.62540528 16.656422   18.64185592 18.67601684 17.38280599 20.03492453
+ 20.43416041]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.62540528 16.656422   18.64185592 18.67601684 17.38280599 20.03492453
+ 20.43416041]
+Fitting galaxies:  46%|████▋     | 81/175 [08:34<08:11,  5.23s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [66.73030748 76.24213133 30.26286958 24.91716119 83.07901919 28.62111745]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [73.60828853 83.58737705 32.42729436 30.38419078 89.76333293 32.84485355]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [73.60828853 83.58737705 32.42729436 30.38419078 89.76333293 32.84485355]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [73.60828853 83.58737705 32.42729436 30.38419078 89.76333293 32.84485355]
+Fitting galaxies:  47%|████▋     | 82/175 [08:44<10:06,  6.52s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [ 44.61882423  44.07125987 107.26639731  53.10961687  30.97920813
+  47.68746943]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 44.89017838  50.65648291 128.72053201  58.35516819  37.12516408
+  69.78036921]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 44.89017838  50.65648291 128.72053201  58.35516819  37.12516408
+  69.78036921]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 44.89017838  50.65648291 128.72053201  58.35516819  37.12516408
+  69.78036921]
+Fitting galaxies:  47%|████▋     | 83/175 [08:52<10:53,  7.10s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.98517465 18.45482707 18.36959439 17.72131566 19.02288657 20.60413996]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.98517465 18.45482707 18.36959439 17.72131566 19.02288657 20.60413996]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.98517465 18.45482707 18.36959439 17.72131566 19.02288657 20.60413996]
+Fitting galaxies:  48%|████▊     | 84/175 [08:58<10:03,  6.63s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.75845421 47.97220808 47.27785815 31.9874038   1.         50.80917627]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.75845421 47.97220808 47.27785815 31.9874038   1.         50.80917627]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [34.75845421 47.97220808 47.27785815 31.9874038   1.         50.80917627]
+Fitting galaxies:  49%|████▊     | 85/175 [09:02<08:54,  5.93s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.24397644 21.37981513 23.89655271 38.35446898 33.77570064 18.75273737
+ 23.52710199]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.24397644 21.37981513 23.89655271 38.35446898 33.77570064 18.75273737
+ 23.52710199]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.24397644 21.37981513 23.89655271 38.35446898 33.77570064 18.75273737
+ 23.52710199]
+Fitting galaxies:  49%|████▉     | 86/175 [09:09<09:02,  6.09s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.56604507 22.62559033 24.84140165 25.59128843 20.42317469 22.76156536]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.56604507 22.62559033 24.84140165 25.59128843 20.42317469 22.76156536]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.56604507 22.62559033 24.84140165 25.59128843 20.42317469 22.76156536]
+Fitting galaxies:  50%|████▉     | 87/175 [09:14<08:30,  5.80s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [48.19748558 52.0817881  73.75005849 86.85016137 47.68786301 44.16139862
+ 49.60721888]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 81.95667647  95.05411394 139.24837978 147.92881551  74.39839852
+  80.74707466 103.20468964]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 81.95667647  95.05411394 139.24837978 147.92881551  74.39839852
+  80.74707466 103.20468964]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 81.95667647  95.05411394 139.24837978 147.92881551  74.39839852
+  80.74707466 103.20468964]
+Fitting galaxies:  50%|█████     | 88/175 [09:23<09:58,  6.88s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.65207796 21.14483179 24.98915702 20.54813877 22.56313773 19.18584825]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.65207796 21.14483179 24.98915702 20.54813877 22.56313773 19.18584825]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.65207796 21.14483179 24.98915702 20.54813877 22.56313773 19.18584825]
+Fitting galaxies:  51%|█████     | 89/175 [09:28<09:07,  6.36s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [63.03561812 46.70965612 73.60773881 68.02614341 54.76044304 58.72631749
+ 67.75402891]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [79.38309854 56.57256288 95.52928537 96.50863013 66.50322775 76.77520635
+ 94.77058005]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [79.38309854 56.57256288 95.52928537 96.50863013 66.50322775 76.77520635
+ 94.77058005]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [79.38309854 56.57256288 95.52928537 96.50863013 66.50322775 76.77520635
+ 94.77058005]
+Fitting galaxies:  51%|█████▏    | 90/175 [09:37<09:59,  7.06s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [33.15033431 33.06580262 35.34924657 38.36920571 37.54133156 28.34805681
+ 34.7729919 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [33.15033431 33.06580262 35.34924657 38.36920571 37.54133156 28.34805681
+ 34.7729919 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [33.15033431 33.06580262 35.34924657 38.36920571 37.54133156 28.34805681
+ 34.7729919 ]
+Fitting galaxies:  53%|█████▎    | 92/175 [09:43<07:08,  5.17s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [43.34080406 52.89694548 34.28028689 32.36322429 28.35762959 22.41675814
+ 28.15795095]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [43.34080406 52.89694548 34.28028689 32.36322429 28.35762959 22.41675814
+ 28.15795095]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [43.34080406 52.89694548 34.28028689 32.36322429 28.35762959 22.41675814
+ 28.15795095]
+Fitting galaxies:  53%|█████▎    | 93/175 [09:48<07:06,  5.20s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.61597441 24.89314638 21.11230913 17.48175022 23.89391853 23.41242247]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.61597441 24.89314638 21.11230913 17.48175022 23.89391853 23.41242247]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.61597441 24.89314638 21.11230913 17.48175022 23.89391853 23.41242247]
+Fitting galaxies:  54%|█████▎    | 94/175 [09:53<06:55,  5.13s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [ 37.19083643 104.66859755  96.23228572 107.55640716  37.31448578
+   1.          58.13473428]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 37.6240477  126.73421771 106.61198389 137.87533251  36.098808
+   1.          52.98632942]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 37.6240477  126.73421771 106.61198389 137.87533251  36.098808
+   1.          52.98632942]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 37.6240477  126.73421771 106.61198389 137.87533251  36.098808
+   1.          52.98632942]
+Fitting galaxies:  54%|█████▍    | 95/175 [10:03<08:28,  6.36s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.94624037 44.89360897 31.03971686 32.72639356 48.33258044 25.6583032 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.94624037 44.89360897 31.03971686 32.72639356 48.33258044 25.6583032 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.94624037 44.89360897 31.03971686 32.72639356 48.33258044 25.6583032 ]
+Fitting galaxies:  55%|█████▌    | 97/175 [10:08<06:09,  4.74s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.32601115 28.46318646 27.5721688  24.85052538 24.41968052 26.9629533 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.32601115 28.46318646 27.5721688  24.85052538 24.41968052 26.9629533 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.32601115 28.46318646 27.5721688  24.85052538 24.41968052 26.9629533 ]
+Fitting galaxies:  56%|█████▌    | 98/175 [10:13<06:11,  4.82s/it]The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.22885402 23.16396508 19.98008756 22.70459449 17.67522864 24.17734833]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.22885402 23.16396508 19.98008756 22.70459449 17.67522864 24.17734833]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.22885402 23.16396508 19.98008756 22.70459449 17.67522864 24.17734833]
+Fitting galaxies:  57%|█████▋    | 100/175 [10:18<04:47,  3.83s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [65.31271349 69.92810836 49.94603689 41.716897   65.92262502 39.54712123]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [89.61098532 89.98647949 57.22370662 60.39897071 74.17363024 52.55257154]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [89.61098532 89.98647949 57.22370662 60.39897071 74.17363024 52.55257154]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [89.61098532 89.98647949 57.22370662 60.39897071 74.17363024 52.55257154]
+Fitting galaxies:  58%|█████▊    | 102/175 [10:24<04:24,  3.62s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [48.04446519 63.24803353 65.31553615 27.55271984  1.         50.13545851]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [46.33803214 61.93088284 64.68697946 27.99931934  1.         55.97455664]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [46.33803214 61.93088284 64.68697946 27.99931934  1.         55.97455664]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [46.33803214 61.93088284 64.68697946 27.99931934  1.         55.97455664]
+Fitting galaxies:  59%|█████▉    | 103/175 [10:41<07:36,  6.34s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.38401223 24.97024746 24.06943132 26.8215397  24.46299854 21.45156671]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.38401223 24.97024746 24.06943132 26.8215397  24.46299854 21.45156671]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.38401223 24.97024746 24.06943132 26.8215397  24.46299854 21.45156671]
+Fitting galaxies:  60%|██████    | 105/175 [10:46<05:40,  4.86s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [42.61819494 87.19649614 90.35412315 41.52428142 33.54894666 44.74160051]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [44.5198958  82.5416406  94.04618836 49.4865798  40.70917135 62.84795531]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [44.5198958  82.5416406  94.04618836 49.4865798  40.70917135 62.84795531]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [44.5198958  82.5416406  94.04618836 49.4865798  40.70917135 62.84795531]
+Fitting galaxies:  61%|██████    | 106/175 [10:54<06:19,  5.51s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.30951838 31.15565937 42.36541444 39.98889938 30.7098907  38.16814389
+ 40.40338191]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.30951838 31.15565937 42.36541444 39.98889938 30.7098907  38.16814389
+ 40.40338191]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.30951838 31.15565937 42.36541444 39.98889938 30.7098907  38.16814389
+ 40.40338191]
+Fitting galaxies:  61%|██████    | 107/175 [10:59<06:16,  5.53s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [104.65674188  44.44516511 127.74956745 128.83557882  32.56397512
+  36.68029769  49.0396241 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [163.98565208  48.21110809 220.14606116 225.43060718  35.29205242
+  36.38518827  45.4871925 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [163.98565208  48.21110809 220.14606116 225.43060718  35.29205242
+  36.38518827  45.4871925 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [163.98565208  48.21110809 220.14606116 225.43060718  35.29205242
+  36.38518827  45.4871925 ]
+Fitting galaxies:  62%|██████▏   | 108/175 [11:09<07:18,  6.54s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.40530034 20.70270546 29.93947318 22.43073091 21.69382056 31.84653202
+ 25.90122546]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.40530034 20.70270546 29.93947318 22.43073091 21.69382056 31.84653202
+ 25.90122546]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.40530034 20.70270546 29.93947318 22.43073091 21.69382056 31.84653202
+ 25.90122546]
+Fitting galaxies:  62%|██████▏   | 109/175 [11:16<07:16,  6.62s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [28.08193108 60.61526836 30.14645542 68.92217329 67.78758814 48.91294504
+ 35.99625435]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [34.00749694 62.77690101 42.85233564 71.34720586 69.93781854 49.39815114
+ 51.35349812]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [34.00749694 62.77690101 42.85233564 71.34720586 69.93781854 49.39815114
+ 51.35349812]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [34.00749694 62.77690101 42.85233564 71.34720586 69.93781854 49.39815114
+ 51.35349812]
+Fitting galaxies:  63%|██████▎   | 110/175 [11:33<10:15,  9.46s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.29095774 22.57400542 30.02824054 38.25401134 37.01494823 24.99793981
+ 23.18123477]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.29095774 22.57400542 30.02824054 38.25401134 37.01494823 24.99793981
+ 23.18123477]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.29095774 22.57400542 30.02824054 38.25401134 37.01494823 24.99793981
+ 23.18123477]
+Fitting galaxies:  63%|██████▎   | 111/175 [11:39<09:08,  8.58s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [28.40650314 31.89490545 25.79090217 33.59048528 35.12262712 29.69418406
+ 27.19460208]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [28.40650314 31.89490545 25.79090217 33.59048528 35.12262712 29.69418406
+ 27.19460208]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [28.40650314 31.89490545 25.79090217 33.59048528 35.12262712 29.69418406
+ 27.19460208]
+Fitting galaxies:  64%|██████▍   | 112/175 [11:45<08:10,  7.79s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.21818721 31.70524051 22.41640351 29.74696381 30.34700956 24.76196167
+ 24.08589873]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.21818721 31.70524051 22.41640351 29.74696381 30.34700956 24.76196167
+ 24.08589873]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.21818721 31.70524051 22.41640351 29.74696381 30.34700956 24.76196167
+ 24.08589873]
+Fitting galaxies:  65%|██████▍   | 113/175 [11:51<07:25,  7.18s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [45.31095175 60.29295761 59.99395441 46.93146787  1.         65.16976125]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 69.76685544  95.76889668  99.88036768  55.12636281   1.
+ 107.92107966]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 69.76685544  95.76889668  99.88036768  55.12636281   1.
+ 107.92107966]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 69.76685544  95.76889668  99.88036768  55.12636281   1.
+ 107.92107966]
+Fitting galaxies:  65%|██████▌   | 114/175 [11:59<07:41,  7.56s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.62756669 19.93885827 20.23135396 16.59380258 18.77606397 19.79129889]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.62756669 19.93885827 20.23135396 16.59380258 18.77606397 19.79129889]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.62756669 19.93885827 20.23135396 16.59380258 18.77606397 19.79129889]
+Fitting galaxies:  66%|██████▌   | 115/175 [12:04<06:46,  6.77s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.63735444 17.7579703  17.22994251 18.34853528 17.44772431 17.14314965]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.63735444 17.7579703  17.22994251 18.34853528 17.44772431 17.14314965]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.63735444 17.7579703  17.22994251 18.34853528 17.44772431 17.14314965]
+Fitting galaxies:  66%|██████▋   | 116/175 [12:09<06:08,  6.25s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.84081485 54.131649   51.73181693 27.96241714 28.15645168 32.99293795]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.84081485 54.131649   51.73181693 27.96241714 28.15645168 32.99293795]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.84081485 54.131649   51.73181693 27.96241714 28.15645168 32.99293795]
+Fitting galaxies:  67%|██████▋   | 117/175 [12:14<05:33,  5.75s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.88044168 23.71620853 31.10493613 29.74817024 21.47118001 22.97939213]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.88044168 23.71620853 31.10493613 29.74817024 21.47118001 22.97939213]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.88044168 23.71620853 31.10493613 29.74817024 21.47118001 22.97939213]
+Fitting galaxies:  67%|██████▋   | 118/175 [12:19<05:14,  5.52s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [28.57789037 58.46849439 63.15782529 29.17982159 26.89910043 45.60690617]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [45.90381868 92.95858277 89.31874826 42.21639743 49.91192892 70.86860188]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [45.90381868 92.95858277 89.31874826 42.21639743 49.91192892 70.86860188]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [45.90381868 92.95858277 89.31874826 42.21639743 49.91192892 70.86860188]
+Fitting galaxies:  68%|██████▊   | 119/175 [12:27<05:51,  6.27s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.56042585 27.75388774 32.7251262  33.3849155  33.19779102 33.25148078
+ 29.44300134]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.56042585 27.75388774 32.7251262  33.3849155  33.19779102 33.25148078
+ 29.44300134]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.56042585 27.75388774 32.7251262  33.3849155  33.19779102 33.25148078
+ 29.44300134]
+Fitting galaxies:  69%|██████▊   | 120/175 [12:33<05:38,  6.15s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.18000136 32.79258568 25.71374668 26.50552915 36.14489258 29.3635254 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.18000136 32.79258568 25.71374668 26.50552915 36.14489258 29.3635254 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [25.18000136 32.79258568 25.71374668 26.50552915 36.14489258 29.3635254 ]
+Fitting galaxies:  70%|██████▉   | 122/175 [12:37<03:55,  4.44s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.22576298 21.07047203 17.83272731 17.98613502 20.8388892  17.6724181 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.22576298 21.07047203 17.83272731 17.98613502 20.8388892  17.6724181 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.22576298 21.07047203 17.83272731 17.98613502 20.8388892  17.6724181 ]
+Fitting galaxies:  70%|███████   | 123/175 [12:43<04:01,  4.64s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.68974314 22.71446166 24.95034587 18.55173577 20.23839418 21.39922627]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.68974314 22.71446166 24.95034587 18.55173577 20.23839418 21.39922627]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.68974314 22.71446166 24.95034587 18.55173577 20.23839418 21.39922627]
+Fitting galaxies:  71%|███████   | 124/175 [12:48<03:59,  4.70s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.97958448 31.78854341 27.19632005 25.98331376 36.09154559 22.70775175]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.97958448 31.78854341 27.19632005 25.98331376 36.09154559 22.70775175]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.97958448 31.78854341 27.19632005 25.98331376 36.09154559 22.70775175]
+Fitting galaxies:  71%|███████▏  | 125/175 [12:53<04:03,  4.87s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [42.92263838 53.57106107 53.56557463 36.18797785 46.69406638 42.37666925]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [46.43188807 85.98948046 90.24097547 46.34313121 67.78079369 72.96783896]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [46.43188807 85.98948046 90.24097547 46.34313121 67.78079369 72.96783896]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [46.43188807 85.98948046 90.24097547 46.34313121 67.78079369 72.96783896]
+Fitting galaxies:  72%|███████▏  | 126/175 [13:01<04:45,  5.84s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.14405815 29.76815881 29.01873122 21.54740147 23.62059987 23.97578334]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.14405815 29.76815881 29.01873122 21.54740147 23.62059987 23.97578334]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.14405815 29.76815881 29.01873122 21.54740147 23.62059987 23.97578334]
+Fitting galaxies:  73%|███████▎  | 127/175 [13:06<04:22,  5.46s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.99985215 25.77497041 24.98491875 24.42199089  1.         18.67920272]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.99985215 25.77497041 24.98491875 24.42199089  1.         18.67920272]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [21.99985215 25.77497041 24.98491875 24.42199089  1.         18.67920272]
+Fitting galaxies:  73%|███████▎  | 128/175 [13:15<05:10,  6.61s/it]The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.05490852 26.14577284 24.46027229 17.24711067 16.57568196 23.1407161 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.05490852 26.14577284 24.46027229 17.24711067 16.57568196 23.1407161 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 4 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.05490852 26.14577284 24.46027229 17.24711067 16.57568196 23.1407161 ]
+Fitting galaxies:  74%|███████▍  | 130/175 [13:21<03:42,  4.95s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.05156737 20.51038893 20.76778585 21.37606489 21.39172096 19.57477342]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.05156737 20.51038893 20.76778585 21.37606489 21.39172096 19.57477342]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.05156737 20.51038893 20.76778585 21.37606489 21.39172096 19.57477342]
+Fitting galaxies:  75%|███████▍  | 131/175 [13:27<03:48,  5.20s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [38.12445847 27.01624661 25.32271926 33.89105038 24.91058442 21.86115474
+ 29.44191411]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [38.12445847 27.01624661 25.32271926 33.89105038 24.91058442 21.86115474
+ 29.44191411]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [38.12445847 27.01624661 25.32271926 33.89105038 24.91058442 21.86115474
+ 29.44191411]
+Fitting galaxies:  75%|███████▌  | 132/175 [13:34<04:06,  5.74s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.00834847 35.47304197 36.6321714  26.24196158 29.54788573 37.58128287]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.00834847 35.47304197 36.6321714  26.24196158 29.54788573 37.58128287]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.00834847 35.47304197 36.6321714  26.24196158 29.54788573 37.58128287]
+Fitting galaxies:  76%|███████▌  | 133/175 [13:38<03:38,  5.20s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [15.79266087 20.70603262 17.54824119 18.79863395  1.         17.15574841]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [15.79266087 20.70603262 17.54824119 18.79863395  1.         17.15574841]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [15.79266087 20.70603262 17.54824119 18.79863395  1.         17.15574841]
+Fitting galaxies:  77%|███████▋  | 134/175 [13:43<03:35,  5.26s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.55497985 23.99512826 25.18331224 28.65901127 27.9229352  26.19914006
+ 24.67267429]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.55497985 23.99512826 25.18331224 28.65901127 27.9229352  26.19914006
+ 24.67267429]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.55497985 23.99512826 25.18331224 28.65901127 27.9229352  26.19914006
+ 24.67267429]
+Fitting galaxies:  77%|███████▋  | 135/175 [13:50<03:44,  5.61s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [ 36.96145461  72.28010355  93.54120757  46.75089953  72.01463902
+  36.28783143 101.50680438]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 76.18821445  93.40171314 131.98894508  82.19724125  93.26678038
+  44.88316179 158.61566254]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 76.18821445  93.40171314 131.98894508  82.19724125  93.26678038
+  44.88316179 158.61566254]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 76.18821445  93.40171314 131.98894508  82.19724125  93.26678038
+  44.88316179 158.61566254]
+Fitting galaxies:  78%|███████▊  | 136/175 [14:01<04:38,  7.14s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [37.63925571 90.64790057 91.70454944 44.36749545 37.48555854 70.74695814]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.16979879 113.89098791 118.46788001  74.29968685  59.62703306
+ 111.08061172]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.16979879 113.89098791 118.46788001  74.29968685  59.62703306
+ 111.08061172]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.16979879 113.89098791 118.46788001  74.29968685  59.62703306
+ 111.08061172]
+Fitting galaxies:  78%|███████▊  | 137/175 [14:09<04:47,  7.56s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.27743614 20.17366693 22.85099694 18.44533818 16.29142306 19.09500375]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.27743614 20.17366693 22.85099694 18.44533818 16.29142306 19.09500375]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.27743614 20.17366693 22.85099694 18.44533818 16.29142306 19.09500375]
+Fitting galaxies:  79%|███████▉  | 138/175 [14:14<04:12,  6.82s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.72097762 24.74631609 21.62014544 20.96297531 22.38078031 25.39918904]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.72097762 24.74631609 21.62014544 20.96297531 22.38078031 25.39918904]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.72097762 24.74631609 21.62014544 20.96297531 22.38078031 25.39918904]
+Fitting galaxies:  80%|████████  | 140/175 [14:19<02:47,  4.79s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [35.92336863 37.43103361 88.78064611 94.70369791 38.48901805 31.69800197
+ 77.51213042]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 81.41428807  66.78857624 175.20570951 180.8172353   66.92467605
+  68.21087818 119.47753743]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 81.41428807  66.78857624 175.20570951 180.8172353   66.92467605
+  68.21087818 119.47753743]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 81.41428807  66.78857624 175.20570951 180.8172353   66.92467605
+  68.21087818 119.47753743]
+Fitting galaxies:  81%|████████  | 141/175 [14:28<03:19,  5.87s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.59893411 19.76482769 20.99096925 20.82599433 16.00816394 18.86911431]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.59893411 19.76482769 20.99096925 20.82599433 16.00816394 18.86911431]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.59893411 19.76482769 20.99096925 20.82599433 16.00816394 18.86911431]
+Fitting galaxies:  81%|████████  | 142/175 [14:33<03:05,  5.61s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [46.06275224 71.14840145 72.10469662 44.54399084 38.50032148 54.81785983]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 53.46529123 108.30946065 110.77526197  56.56297451  52.61844505
+  78.8999077 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 53.46529123 108.30946065 110.77526197  56.56297451  52.61844505
+  78.8999077 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 53.46529123 108.30946065 110.77526197  56.56297451  52.61844505
+  78.8999077 ]
+Fitting galaxies:  82%|████████▏ | 143/175 [14:41<03:18,  6.19s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.88149616 22.65599523 24.36520511 23.12465776  1.         21.39787555]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.88149616 22.65599523 24.36520511 23.12465776  1.         21.39787555]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.88149616 22.65599523 24.36520511 23.12465776  1.         21.39787555]
+Fitting galaxies:  82%|████████▏ | 144/175 [14:46<02:59,  5.78s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.47066623 19.47844181 20.06792901 17.29745093  1.         18.90981541]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.47066623 19.47844181 20.06792901 17.29745093  1.         18.90981541]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [19.47066623 19.47844181 20.06792901 17.29745093  1.         18.90981541]
+Fitting galaxies:  83%|████████▎ | 145/175 [14:51<02:46,  5.55s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [53.08198611 68.76688088 68.85192226 74.78150427 67.76456449 79.1386741 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 84.19906553 104.17498953  94.64776947 114.56657225 115.64192025
+ 144.6713685 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 84.19906553 104.17498953  94.64776947 114.56657225 115.64192025
+ 144.6713685 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 84.19906553 104.17498953  94.64776947 114.56657225 115.64192025
+ 144.6713685 ]
+Fitting galaxies:  84%|████████▍ | 147/175 [14:57<02:04,  4.45s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [44.60644833 77.68411431 79.35367938 61.52642863 54.10419842 60.6440307 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 94.37507823 125.83798682 122.77843362  92.64862562  72.9141949
+ 133.12169471]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 94.37507823 125.83798682 122.77843362  92.64862562  72.9141949
+ 133.12169471]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 94.37507823 125.83798682 122.77843362  92.64862562  72.9141949
+ 133.12169471]
+Fitting galaxies:  85%|████████▍ | 148/175 [15:04<02:20,  5.20s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.34991607 19.91900952 21.7343054  21.61874725 18.85684812 18.75125864]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.34991607 19.91900952 21.7343054  21.61874725 18.85684812 18.75125864]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.34991607 19.91900952 21.7343054  21.61874725 18.85684812 18.75125864]
+Fitting galaxies:  85%|████████▌ | 149/175 [15:09<02:10,  5.04s/it]The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.8906905  23.29358659 21.59030167 17.28166259 19.94367854 22.34579744]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.8906905  23.29358659 21.59030167 17.28166259 19.94367854 22.34579744]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.8906905  23.29358659 21.59030167 17.28166259 19.94367854 22.34579744]
+Fitting galaxies:  86%|████████▌ | 150/175 [15:17<02:24,  5.77s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [35.94792213 78.48717066 81.73057951 41.65136559 45.5257059  58.81459657]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.06018097 104.7614492  112.70956841  48.81443231  57.40202753
+  81.74903047]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.06018097 104.7614492  112.70956841  48.81443231  57.40202753
+  81.74903047]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.06018097 104.7614492  112.70956841  48.81443231  57.40202753
+  81.74903047]
+Fitting galaxies:  86%|████████▋ | 151/175 [15:25<02:34,  6.43s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [40.38768093 44.67451459 44.65505366 35.65254318 32.30073394 33.7694209 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [40.38768093 44.67451459 44.65505366 35.65254318 32.30073394 33.7694209 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [40.38768093 44.67451459 44.65505366 35.65254318 32.30073394 33.7694209 ]
+Fitting galaxies:  87%|████████▋ | 152/175 [15:28<02:09,  5.63s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.29634958 18.27392648 19.78166164 18.13853504 20.24252438 19.56540211]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.29634958 18.27392648 19.78166164 18.13853504 20.24252438 19.56540211]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [18.29634958 18.27392648 19.78166164 18.13853504 20.24252438 19.56540211]
+Fitting galaxies:  87%|████████▋ | 153/175 [15:33<01:59,  5.41s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [40.89790811 63.31645941 73.2865929  60.68417339 53.84360717 55.55127876]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.27751492 104.76150423 111.53525922  96.59169316 102.10280919
+  82.37779082]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.27751492 104.76150423 111.53525922  96.59169316 102.10280919
+  82.37779082]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 57.27751492 104.76150423 111.53525922  96.59169316 102.10280919
+  82.37779082]
+Fitting galaxies:  88%|████████▊ | 154/175 [15:41<02:05,  5.95s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.40703812 39.07353723 42.16267867 34.66427999 30.57099586 33.92582513]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.40703812 39.07353723 42.16267867 34.66427999 30.57099586 33.92582513]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.40703812 39.07353723 42.16267867 34.66427999 30.57099586 33.92582513]
+Fitting galaxies:  89%|████████▊ | 155/175 [15:45<01:50,  5.55s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [40.7424094  69.29371236 64.86658862 39.39816435 43.33111337 53.50197974]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [48.60005648 95.50471935 86.78104788 50.41806041 51.54234362 69.90581221]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [48.60005648 95.50471935 86.78104788 50.41806041 51.54234362 69.90581221]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [48.60005648 95.50471935 86.78104788 50.41806041 51.54234362 69.90581221]
+Fitting galaxies:  89%|████████▉ | 156/175 [15:53<01:55,  6.07s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.00602033 21.22914297 15.1371111  16.33193107  1.         18.98196278]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.00602033 21.22914297 15.1371111  16.33193107  1.         18.98196278]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [16.00602033 21.22914297 15.1371111  16.33193107  1.         18.98196278]
+Fitting galaxies:  90%|████████▉ | 157/175 [15:57<01:41,  5.62s/it]The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.12900705 15.56419922 17.78676651 19.34094021 16.84790439 16.00932549]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.12900705 15.56419922 17.78676651 19.34094021 16.84790439 16.00932549]
+The chain is shorter than 50 times the integrated autocorrelation time for 1 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.12900705 15.56419922 17.78676651 19.34094021 16.84790439 16.00932549]
+Fitting galaxies:  90%|█████████ | 158/175 [16:02<01:31,  5.40s/it]The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.16351035 22.10579176 19.79141672 20.56173314  1.         19.39829467]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.16351035 22.10579176 19.79141672 20.56173314  1.         19.39829467]
+The chain is shorter than 50 times the integrated autocorrelation time for 2 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [17.16351035 22.10579176 19.79141672 20.56173314  1.         19.39829467]
+Fitting galaxies:  91%|█████████ | 159/175 [16:06<01:22,  5.14s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [45.53914529 38.43574703 40.34273936 45.61775976 35.98650623 42.5872499
+ 36.83480462]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [59.32259556 57.10486352 69.97743177 75.60930847 46.14211318 48.19769113
+ 48.27179394]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [59.32259556 57.10486352 69.97743177 75.60930847 46.14211318 48.19769113
+ 48.27179394]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [59.32259556 57.10486352 69.97743177 75.60930847 46.14211318 48.19769113
+ 48.27179394]
+Fitting galaxies:  91%|█████████▏| 160/175 [16:15<01:33,  6.24s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [ 44.18093663 101.55723962 103.05609839  42.49240691  43.55556881
+  55.38340539]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 56.56776169 130.9321932  138.38319596  51.35939188  63.39323685
+  82.84556457]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 56.56776169 130.9321932  138.38319596  51.35939188  63.39323685
+  82.84556457]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 56.56776169 130.9321932  138.38319596  51.35939188  63.39323685
+  82.84556457]
+Fitting galaxies:  92%|█████████▏| 161/175 [16:23<01:32,  6.60s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.00373229 29.05890927 24.95196113 22.28033637 19.97049482 35.3706269 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.00373229 29.05890927 24.95196113 22.28033637 19.97049482 35.3706269 ]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [27.00373229 29.05890927 24.95196113 22.28033637 19.97049482 35.3706269 ]
+Fitting galaxies:  93%|█████████▎| 162/175 [16:28<01:19,  6.15s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.4258044  36.9097462  31.95585661 50.01694897 43.96397113 35.8305989
+ 30.37191537]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.4258044  36.9097462  31.95585661 50.01694897 43.96397113 35.8305989
+ 30.37191537]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.4258044  36.9097462  31.95585661 50.01694897 43.96397113 35.8305989
+ 30.37191537]
+Fitting galaxies:  93%|█████████▎| 163/175 [16:34<01:12,  6.03s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.16136723 33.80338688 26.22423023 31.1088387  23.23179981 25.52952786]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.16136723 33.80338688 26.22423023 31.1088387  23.23179981 25.52952786]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [26.16136723 33.80338688 26.22423023 31.1088387  23.23179981 25.52952786]
+Fitting galaxies:  94%|█████████▍| 165/175 [16:38<00:42,  4.27s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [102.91963543  83.45735053  71.83011508  96.7179758    1.
+  98.96957748]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [234.64998373  94.24855338 158.06645891 219.70917961   1.
+ 135.88641016]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [331.50454227  98.38271299 225.98101436 288.67879653   1.
+ 152.17518061]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [331.50454227  98.38271299 225.98101436 288.67879653   1.
+ 152.17518061]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [331.50454227  98.38271299 225.98101436 288.67879653   1.
+ 152.17518061]
+Fitting galaxies:  95%|█████████▍| 166/175 [16:51<00:57,  6.43s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [38.07390041 59.9760136  43.57296961 35.43230556 48.5477768  39.79164881]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [42.32791366 77.76682789 66.85983305 46.50052628 56.487386   47.22403518]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [42.32791366 77.76682789 66.85983305 46.50052628 56.487386   47.22403518]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [42.32791366 77.76682789 66.85983305 46.50052628 56.487386   47.22403518]
+Fitting galaxies:  95%|█████████▌| 167/175 [16:57<00:50,  6.27s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [37.09815807 38.69722992 39.63462563 35.52239003 36.30793416 31.85071063]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [37.09815807 38.69722992 39.63462563 35.52239003 36.30793416 31.85071063]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [37.09815807 38.69722992 39.63462563 35.52239003 36.30793416 31.85071063]
+Fitting galaxies:  96%|█████████▌| 168/175 [17:01<00:40,  5.81s/it]The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [ 44.29216094  72.87731577 122.70959909 133.73411101  63.48669252
+  95.84771037 119.58606288]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 80.17430587 108.71903259 215.09706234 228.93557836  87.15456247
+ 114.67085946 222.58437027]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [102.79799402 122.43816259 264.46172691 283.38318528  96.91601546
+ 137.86569788 279.52075972]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [102.79799402 122.43816259 264.46172691 283.38318528  96.91601546
+ 137.86569788 279.52075972]
+The chain is shorter than 50 times the integrated autocorrelation time for 7 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 60;
+tau: [102.79799402 122.43816259 264.46172691 283.38318528  96.91601546
+ 137.86569788 279.52075972]
+Fitting galaxies:  97%|█████████▋| 169/175 [17:13<00:44,  7.48s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.96209798 23.03538267 21.65577855 23.93345182 22.38804228 20.65399163]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.96209798 23.03538267 21.65577855 23.93345182 22.38804228 20.65399163]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [23.96209798 23.03538267 21.65577855 23.93345182 22.38804228 20.65399163]
+Fitting galaxies:  97%|█████████▋| 170/175 [17:18<00:33,  6.64s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.99942243 25.44071519 20.99849288 21.26951363 22.82340489 24.49337575]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.99942243 25.44071519 20.99849288 21.26951363 22.82340489 24.49337575]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.99942243 25.44071519 20.99849288 21.26951363 22.82340489 24.49337575]
+Fitting galaxies:  98%|█████████▊| 171/175 [17:22<00:24,  6.06s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.32611961 30.82486449 25.09038545 26.13064608 29.1570174  26.95311166]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.32611961 30.82486449 25.09038545 26.13064608 29.1570174  26.95311166]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [22.32611961 30.82486449 25.09038545 26.13064608 29.1570174  26.95311166]
+Fitting galaxies:  98%|█████████▊| 172/175 [17:27<00:16,  5.66s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [37.56933677 58.59007748 58.40775701 31.99946374 34.18695715 44.93459489]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 56.62735586 143.12513515 145.15436025  51.59323444  53.37003844
+  94.08877407]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 56.62735586 143.12513515 145.15436025  51.59323444  53.37003844
+  94.08877407]
+The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [ 56.62735586 143.12513515 145.15436025  51.59323444  53.37003844
+  94.08877407]
+Fitting galaxies:  99%|█████████▉| 173/175 [17:35<00:12,  6.28s/it]The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.42953711 23.95446397 22.55043636 19.30555438 22.52897194 23.24730099]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.42953711 23.95446397 22.55043636 19.30555438 22.52897194 23.24730099]
+The chain is shorter than 50 times the integrated autocorrelation time for 5 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [20.42953711 23.95446397 22.55043636 19.30555438 22.52897194 23.24730099]
+Fitting galaxies:  99%|█████████▉| 174/175 [17:40<00:05,  5.89s/it]The chain is shorter than 50 times the integrated autocorrelation time for 6 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 20;
+tau: [31.22264967 79.72384104 82.37104728 34.94135229 38.95516183 43.06547702]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [34.55524159 71.18369675 72.70563684 39.78892417 39.89547351 56.97112052]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [34.55524159 71.18369675 72.70563684 39.78892417 39.89547351 56.97112052]
+The chain is shorter than 50 times the integrated autocorrelation time for 3 parameter(s). Use this estimate with caution and run a longer chain!
+N/50 = 40;
+tau: [34.55524159 71.18369675 72.70563684 39.78892417 39.89547351 56.97112052]
+Fitting galaxies: 100%|██████████| 175/175 [17:47<00:00,  6.42s/it]Fitting galaxies: 100%|██████████| 175/175 [17:47<00:00,  6.10s/it]
+
+                 MCMC fit summary                 
+──────────────────────────────────────────────────
+  Galaxies fitted : 156   (failed / skipped: 19)
+  χ²_ν                 mean=1.919  median=0.747
+  acceptance frac      mean=0.255  median=0.289
+  χ²_ν < 2 (good) : 121/156  (78%)
+  autocorr τ           mean=47.6  median=27.6
+  n_eff                mean=333  median=336
+  ⚠ 1 galaxies hit max_steps without reaching min_n_eff: ['NGC2998']
+  ⚠ 38 galaxies: acceptance < 0.15
+──────────────────────────────────────────────────
+Done. Saved SR-A_rerun.csv and SR-A_samples.npz
