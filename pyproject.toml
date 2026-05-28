@@ -26,8 +26,11 @@ dependencies = [
     "astropy==7.2.0",
     "emcee==3.1.6",
     "pyarrow==21.0.0",
+    "statsmodels",
+    "tqdm",
 
     # Plotting
     "matplotlib==3.10.7",
     "seaborn==0.13.2",
+    "corner",
 ]
